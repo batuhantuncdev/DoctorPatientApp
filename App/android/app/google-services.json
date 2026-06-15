@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "47158847308",
+    "project_id": "doctor-d6458",
+    "storage_bucket": "doctor-d6458.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47158847308:android:76a9635f7f6c833c4451e9",
+        "android_client_info": {
+          "package_name": "com.example.doctorpatientapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "47158847308-ssbsvbriggflepi7akk3hiff410btp6f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApJ-RHEBE6VGiIP5ntX4JxQ51h8ZVE-tQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "47158847308-ssbsvbriggflepi7akk3hiff410btp6f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

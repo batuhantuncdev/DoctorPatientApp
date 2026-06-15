@@ -1,0 +1,8 @@
+node_modules/
+Backend/node_modules/
+
+.env
+.env.*
+
+Backend/lib/serviceAccountKey.json
+**/serviceAccountKey.json

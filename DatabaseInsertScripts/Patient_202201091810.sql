@@ -1,0 +1,2 @@
+INSERT INTO APP_DOCTOR.Patient (id,userId,username,usertype,gender,fullname) VALUES
+	 ('03a5f8b2-90ef-4eb6-b031-c01d5aa37a72','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','PatientTestUser1','PATIENT','FEMALE','Female Patient User');

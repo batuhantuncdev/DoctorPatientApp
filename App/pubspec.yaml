@@ -1,0 +1,39 @@
+name: doctorpatientapp
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.15.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^1.2.1
+  firebase_messaging: ^11.2.5
+  api_cache_manager: ^1.0.2
+  snippet_coder_utils: ^1.0.9
+  cupertino_icons: ^1.0.2
+  localstorage: ^4.0.0+1
+  image_picker: ^0.8.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^1.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/hospitalLogo.png
+  fonts:
+    - family: Source Sans Pro
+      fonts:
+        - asset: fonts/SourceSansPro-Regular.ttf
+        - asset: fonts/SourceSansPro-Bold.ttf
+        - asset: fonts/SourceSansPro-Light.ttf
+

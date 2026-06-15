@@ -1,0 +1,9 @@
+INSERT INTO APP_DOCTOR.Message (id,messageSenderId,messageReceiverId,message,messageTime,messageNotificationEventName,isDelivered,messageSenderUsername,messageReceiverUserName) VALUES
+	 ('06ad2db5-7898-4186-811b-eb2199fd94fa','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-11 09:39:16','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('5bfbe8e3-7e58-47e1-ba70-66c9b4359a71','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-10 14:00:49','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('8419c8da-73a2-4578-92d9-28c7ef11689f','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','Merhaba','2022-01-10 13:17:43','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('a85ce1d3-17e3-4462-a9e2-f25ae45d675b','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-11 09:40:05','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('aacd4f00-efb2-4e81-9cd2-f3ac36d60615','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-10 14:01:40','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('d0cc50db-e1aa-406c-a784-d1d770e0c2e6','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-10 14:00:16','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('d0dddc60-0513-453d-96ee-346379cb9ef0','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-11 14:53:58','example',1,'PatientTestUser1','DoctorTestUser'),
+	 ('ec0f6723-a645-43a2-a0a4-414b8a98dd1a','e7eabe71-9d5e-406e-bd7c-55bec4ffed9c','19bdef71-e042-4635-830c-dc4d3282817c','testMessage','2022-01-10 14:01:24','example',1,'PatientTestUser1','DoctorTestUser');

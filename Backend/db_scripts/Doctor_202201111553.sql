@@ -1,0 +1,14 @@
+INSERT INTO APP_DOCTOR.Doctor (id,username,userId,departmentId,usertype,gender,expertness,fullname,departmentName,isOnline) VALUES
+	 ('0f1a5c5c-50e1-418e-ab94-677f62094e6c','DoctorTestUser9','e7c183dc-5ab2-4e82-8012-38f50c300e88','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','ortopedi,dahiliye','Batuhan Tunc','Genel Cerrahi',0),
+	 ('400d93fa-e457-4eff-b0b4-2078d3f3d54d','DoctorTestUser12','d2093d25-ab87-41c2-890e-238ac1a4d613','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','FEMALE','testExpertness','Female Doctor User','Genel Cerrahi',0),
+	 ('4aab9c79-c0c6-4672-89b2-ded6e7fb05e0','DoctorTestUser8','c81ca61e-d497-4bb2-bde6-b265790f5864','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','ortopedi','Erkan Cetin','Genel Cerrahi',0),
+	 ('63c9e558-b28a-4cc2-ae01-30ec783297eb','DoctorTestUser11','8aa5153b-46aa-46ca-9728-85a27a1fe58a','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','radyoloji,ortopedi','Baran Efe','Genel Cerrahi',0),
+	 ('7bcef607-d8f7-43ea-a5be-9c357e309bf1','DoctorTestUser10','c10133be-782b-4307-974d-5a7e3352b8f6','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','uroloji','Inanc Telci','Genel Cerrahi',0),
+	 ('872671c8-23ae-4b9d-ae25-11afaaa4da27','DoctorTestUser2','a0a0b43d-ca9d-4a81-806e-4106e5852f51','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','kardiyoloji, ortopedi','Tes User','Genel Cerrahi',1),
+	 ('87492495-1c94-4a52-8811-80441f7c5c8a','DoctorTestUser3','6a4c6102-330d-4709-871e-eb934cf63e3d','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','FEMALE','testExpertness','Test User','Genel Cerrahi',0),
+	 ('95979778-cead-47b0-9ea9-7fd7c82fcd4c','DoctorTestUser6','177a4165-55de-4086-9e6a-d5c7864514bd','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','FEMALE','testExpertness','Busra Yilmaz','Genel Cerrahi',0),
+	 ('996d5c71-a8ce-430a-8579-35ec58fa2286','DoctorTestUser5','722f1890-7a63-4be1-a618-a40bb77d8a8a','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','testExpertness','Ahmet Yilmaz','Genel Cerrahi',0),
+	 ('bf323af8-e9ab-4d22-ab26-28c86aefe67c','DoctorTestUser4','cbeb11d7-a90e-4f08-b81e-bb7b6966ff4a','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','FEMALE','testExpertness','Test User','Genel Cerrahi',1);
+INSERT INTO APP_DOCTOR.Doctor (id,username,userId,departmentId,usertype,gender,expertness,fullname,departmentName,isOnline) VALUES
+	 ('e1097013-b51e-4e62-a3e3-629cc6d8c94d','DoctorTestUser7','714fcbc4-d5d3-4022-8ca1-a74dcefa6b8c','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','FEMALE','testExpertness','Busra Cetin','Genel Cerrahi',1),
+	 ('e67034bf-809f-4f53-ba96-f2ba2d699ac1','DoctorTestUser','19bdef71-e042-4635-830c-dc4d3282817c','7d6bef5b-fce9-43bf-9fc2-f3207b6fb0df','DOCTOR','MALE','testExpertness','Tes User','Genel Cerrahi',1);
